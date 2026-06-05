@@ -1,0 +1,145 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EquipmentAccounting.Api</name>
+    </assembly>
+    <members>
+        <member name="T:EquipmentAccounting.Api.Controllers.AuthController">
+            <summary>
+            Контроллер аутентификации пользователей
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.AuthController.Login(EquipmentAccounting.Shared.Dto.LoginDto)">
+            <summary>
+            Аутентификация пользователя
+            </summary>
+            <param name="loginDto">Данные для входа</param>
+            <returns>Результат аутентификации</returns>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.AuthController.CheckPassword(System.String,System.String)">
+            <summary>
+            Вспомогательный метод для проверки пароля
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Api.Controllers.CounterpartyController">
+            <summary>
+            Контроллер для управления контрагентами
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.CounterpartyController.GetAll">
+            <summary>
+            Получение всех контрагентов
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.CounterpartyController.GetSuppliers">
+            <summary>
+            Получение поставщиков
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.CounterpartyController.GetDepartments">
+            <summary>
+            Получение подразделений-получателей
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Api.Controllers.EquipmentController">
+            <summary>
+            Контроллер для управления оборудованием
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.EquipmentController.GetAll">
+            <summary>
+            Получение списка всего оборудования
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.EquipmentController.GetById(System.Int32)">
+            <summary>
+            Получение оборудования по идентификатору
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.EquipmentController.Search(System.String)">
+            <summary>
+            Поиск оборудования по инвентарному номеру или наименованию
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.EquipmentController.Create(EquipmentAccounting.Shared.Dto.CreateEquipmentDto)">
+            <summary>
+            Создание нового оборудования
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.EquipmentController.Update(System.Int32,EquipmentAccounting.Shared.Dto.UpdateEquipmentDto)">
+            <summary>
+            Обновление данных оборудования
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.EquipmentController.Delete(System.Int32)">
+            <summary>
+            Удаление оборудования (только если остаток = 0)
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Api.Controllers.ReportController">
+            <summary>
+            Контроллер для формирования отчётов
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.ReportController.GetOperationsReport(EquipmentAccounting.Shared.Dto.ReportRequestDto)">
+            <summary>
+            Формирование отчёта по операциям за период
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.ReportController.GetSummary">
+            <summary>
+            Получение сводки по складу
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Api.Controllers.UserController">
+            <summary>
+            Контроллер управления пользователями (только для администратора)
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.UserController.GetAll">
+            <summary>
+            Получение списка всех пользователей
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.UserController.Create(EquipmentAccounting.Shared.Dto.CreateUserDto)">
+            <summary>
+            Создание нового пользователя
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.UserController.Delete(System.Int32)">
+            <summary>
+            Удаление пользователя
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Api.Controllers.WarehouseController">
+            <summary>
+            Контроллер складских операций (приёмка, выдача, списание)
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.WarehouseController.Receipt(EquipmentAccounting.Shared.Dto.WarehouseOperationDto)">
+            <summary>
+            Приёмка оборудования на склад
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.WarehouseController.Issue(EquipmentAccounting.Shared.Dto.WarehouseOperationDto)">
+            <summary>
+            Выдача оборудования со склада
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.WarehouseController.WriteOff(EquipmentAccounting.Shared.Dto.WarehouseOperationDto)">
+            <summary>
+            Списание оборудования
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.WarehouseController.GetOperations(System.Nullable{System.Int32})">
+            <summary>
+            Получение истории операций
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Api.Controllers.WarehouseController.GetStock">
+            <summary>
+            Получение остатков оборудования
+            </summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,174 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EquipmentAccounting.Client.Employee</name>
+    </assembly>
+    <members>
+        <member name="T:EquipmentAccounting.Client.Employee.App">
+            <summary>
+            Класс приложения для клиента-сотрудника
+            </summary>
+            <summary>
+            App
+            </summary>
+        </member>
+        <member name="F:EquipmentAccounting.Client.Employee.App.ConnectionString">
+            <summary>
+            Строка подключения к SQL Server
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.App.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.App.Main">
+            <summary>
+            Application Entry Point.
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Client.Employee.MainWindow">
+            <summary>
+            Главное окно приложения для сотрудника
+            </summary>
+            <summary>
+            MainWindow
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.MainWindow.LoginButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Обработчик кнопки входа
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.MainWindow.LogoutButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Обработчик кнопки выхода
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.MainWindow.LoadEquipment">
+            <summary>
+            Загрузка списка оборудования
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.MainWindow.LoadEquipmentForCombos">
+            <summary>
+            Загрузка оборудования для выпадающих списков
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.MainWindow.LoadCounterparties">
+            <summary>
+            Загрузка контрагентов
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.MainWindow.LoadHistory">
+            <summary>
+            Загрузка истории операций
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.MainWindow.LoadSummary">
+            <summary>
+            Загрузка сводки
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.MainWindow.SearchButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Поиск оборудования
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.MainWindow.ReceiptButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Приёмка оборудования
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.MainWindow.IssueButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Выдача оборудования
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.MainWindow.ReportButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Формирование отчёта (простой вывод сообщения)
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.MainWindow.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Client.Employee.Models.AuthData">
+            <summary>
+            Данные аутентификации текущего пользователя
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Client.Employee.Models.EquipmentModel">
+            <summary>
+            Модель оборудования для отображения в клиенте
+            </summary>
+        </member>
+        <member name="P:EquipmentAccounting.Client.Employee.Models.EquipmentModel.TotalValue">
+            <summary>
+            Общая стоимость
+            </summary>
+        </member>
+        <member name="P:EquipmentAccounting.Client.Employee.Models.EquipmentModel.QuantityColor">
+            <summary>
+            Цвет строки в зависимости от остатка
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Client.Employee.Services.DatabaseService">
+            <summary>
+            Сервис для прямого доступа к базе данных (без API)
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.Services.DatabaseService.Login(System.String,System.String)">
+            <summary>
+            Проверка аутентификации пользователя
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.Services.DatabaseService.GetEquipment">
+            <summary>
+            Получение списка оборудования
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.Services.DatabaseService.SearchEquipment(System.String)">
+            <summary>
+            Поиск оборудования
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.Services.DatabaseService.Receipt(System.Int32,System.Int32,System.Int32,System.String,System.Int32)">
+            <summary>
+            Приёмка оборудования
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.Services.DatabaseService.Issue(System.Int32,System.Int32,System.Int32,System.String,System.Int32)">
+            <summary>
+            Выдача оборудования
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.Services.DatabaseService.WriteOff(System.Int32,System.Int32,System.String,System.Int32)">
+            <summary>
+            Списание оборудования
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.Services.DatabaseService.GetOperations(System.Nullable{System.Int32})">
+            <summary>
+            Получение истории операций
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.Services.DatabaseService.GetSuppliers">
+            <summary>
+            Получение списка поставщиков
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.Services.DatabaseService.GetDepartments">
+            <summary>
+            Получение списка подразделений-получателей
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Employee.Services.DatabaseService.GetSummary">
+            <summary>
+            Получение сводки по складу
+            </summary>
+        </member>
+    </members>
+</doc>

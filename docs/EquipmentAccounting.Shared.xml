@@ -1,0 +1,113 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EquipmentAccounting.Shared</name>
+    </assembly>
+    <members>
+        <member name="T:EquipmentAccounting.Shared.Dto.AuthResponseDto">
+            <summary>
+            Ответ после аутентификации
+            </summary>
+        </member>
+        <member name="P:EquipmentAccounting.Shared.Dto.AuthResponseDto.IsSuccess">
+            <summary>
+            Успешность аутентификации
+            </summary>
+        </member>
+        <member name="P:EquipmentAccounting.Shared.Dto.AuthResponseDto.ErrorMessage">
+            <summary>
+            Сообщение об ошибке (если есть)
+            </summary>
+        </member>
+        <member name="P:EquipmentAccounting.Shared.Dto.AuthResponseDto.UserId">
+            <summary>
+            Идентификатор пользователя
+            </summary>
+        </member>
+        <member name="P:EquipmentAccounting.Shared.Dto.AuthResponseDto.FullName">
+            <summary>
+            ФИО пользователя
+            </summary>
+        </member>
+        <member name="P:EquipmentAccounting.Shared.Dto.AuthResponseDto.Role">
+            <summary>
+            Роль пользователя
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Shared.Dto.CreateEquipmentDto">
+            <summary>
+            DTO для создания нового оборудования
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Shared.Dto.CreateUserDto">
+            <summary>
+            DTO для создания пользователя
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Shared.Dto.EquipmentDto">
+            <summary>
+            DTO для передачи данных об оборудовании
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Shared.Dto.LoginDto">
+            <summary>
+            DTO для аутентификации пользователя
+            </summary>
+        </member>
+        <member name="P:EquipmentAccounting.Shared.Dto.LoginDto.Login">
+            <summary>
+            Логин пользователя
+            </summary>
+        </member>
+        <member name="P:EquipmentAccounting.Shared.Dto.LoginDto.Password">
+            <summary>
+            Пароль пользователя
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Shared.Dto.OperationResultDto">
+            <summary>
+            Результат выполнения операции
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Shared.Dto.ReportRequestDto">
+            <summary>
+            Запрос на формирование отчёта
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Shared.Dto.UpdateEquipmentDto">
+            <summary>
+            DTO для обновления оборудования
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Shared.Dto.UserDto">
+            <summary>
+            DTO для пользователя
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Shared.Dto.WarehouseOperationDto">
+            <summary>
+            DTO для складской операции
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Shared.Export.ExcelExportService">
+            <summary>
+            Сервис для экспорта данных в Excel
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Shared.Export.ExcelExportService.ExportOperationsToExcel(System.Collections.Generic.List{EquipmentAccounting.Shared.Export.OperationReportItemDto},System.DateTime,System.DateTime)">
+            <summary>
+            Экспорт списка операций в Excel файл
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Shared.Export.ExcelExportService.ExportEquipmentToExcel(System.Collections.Generic.List{EquipmentAccounting.Shared.Dto.EquipmentDto})">
+            <summary>
+            Экспорт списка оборудования в Excel
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Shared.Export.OperationReportItemDto">
+            <summary>
+            Элемент отчёта по операциям
+            </summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EquipmentAccounting.Client.Admin/EquipmentAccounting.Client.Admin.csproj" Id="ecfcb209-b4d3-47a6-b489-49e99b1e62a4" />
+  <Project Path="EquipmentAccounting.Client.Employee/EquipmentAccounting.Client.Employee.csproj" Id="d02ef569-586d-48cf-a8bf-c97aa743bed0" />
+  <Project Path="EquipmentAccounting.Data/EquipmentAccounting.Data.csproj" />
+  <Project Path="EquipmentAccounting.Shared/EquipmentAccounting.Shared.csproj" />
+</Solution>

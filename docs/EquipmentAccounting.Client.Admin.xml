@@ -1,0 +1,74 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EquipmentAccounting.Client.Admin</name>
+    </assembly>
+    <members>
+        <member name="T:EquipmentAccounting.Client.Admin.App">
+            <summary>
+            Класс приложения для администратора
+            </summary>
+            <summary>
+            App
+            </summary>
+        </member>
+        <member name="F:EquipmentAccounting.Client.Admin.App.ConnectionString">
+            <summary>
+            Строка подключения к SQL Server
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Admin.App.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Admin.App.Main">
+            <summary>
+            Application Entry Point.
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Client.Admin.MainWindow">
+            <summary>
+            Логика взаимодействия для MainWindow.xaml
+            </summary>
+            <summary>
+            MainWindow
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Admin.MainWindow.LoginButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Обработчик кнопки входа
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Admin.MainWindow.ShowLoginError(System.String)">
+            <summary>
+            Показать ошибку входа
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Admin.MainWindow.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Client.Admin.Models.AuthData">
+            <summary>
+            Данные аутентификации администратора
+            </summary>
+        </member>
+        <member name="T:EquipmentAccounting.Client.Admin.Services.DatabaseServiceAdmin">
+            <summary>
+            Сервис для прямого доступа к базе данных (админская версия)
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Admin.Services.DatabaseServiceAdmin.GetConnectionString">
+            <summary>
+            Получить строку подключения
+            </summary>
+        </member>
+        <member name="M:EquipmentAccounting.Client.Admin.Services.DatabaseServiceAdmin.UpdateConnectionString(System.String)">
+            <summary>
+            Обновить строку подключения
+            </summary>
+        </member>
+    </members>
+</doc>
