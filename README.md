@@ -1,0 +1,1 @@
+# EquipmentAccounting.Data
